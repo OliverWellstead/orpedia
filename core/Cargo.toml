@@ -1,0 +1,18 @@
+[package]
+name = "cal_core"
+version = "0.1.0"
+edition = "2021"
+description = "Fast calendar + school timetable engine for the RustSwift calendar app"
+
+[lib]
+name = "cal_core"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,14 @@
+# Build outputs
+/build/
+/core/target/
+/app/Icon/Chalk.icns
+/app/Icon/Chalk-1024.png
+
+# macOS
+.DS_Store
+._*
+
+# Editors
+.idea/
+*.iml
+.vscode/
